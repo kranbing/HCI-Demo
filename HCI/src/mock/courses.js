@@ -1,0 +1,71 @@
+export const courses = [
+  {
+    id: 1,
+    name: '机器学习导论与实践',
+    teacher: '李教授',
+    desc: '从零开始学习机器学习的基本概念、算法原理和实践应用，涵盖监督学习、无监督学习等核心内容。',
+    cover: '/images/courses/course-ml-intro.jpg',
+    progress: 65,
+    status: '进行中',
+    chapters: [
+      { id: 1, title: '第1章 机器学习概述', completed: true, duration: '45分钟' },
+      { id: 2, title: '第2章 监督学习', completed: true, duration: '60分钟' },
+      { id: 3, title: '第3章 无监督学习', completed: true, duration: '55分钟' },
+      { id: 4, title: '第4章 模型评估', completed: false, duration: '50分钟' },
+      { id: 5, title: '第5章 神经网络基础', completed: false, duration: '65分钟' },
+    ],
+  },
+  {
+    id: 2,
+    name: '高等数学专题突破',
+    teacher: '王教授',
+    desc: '针对高等数学中的重难点进行专题讲解，包括微积分、线性代数、概率统计等核心知识模块。',
+    cover: '/images/courses/course-math.jpg',
+    progress: 42,
+    status: '进行中',
+    chapters: [
+      { id: 1, title: '第1章 函数与极限', completed: true, duration: '50分钟' },
+      { id: 2, title: '第2章 导数与微分', completed: true, duration: '55分钟' },
+      { id: 3, title: '第3章 积分学', completed: false, duration: '60分钟' },
+      { id: 4, title: '第4章 多元函数微积分', completed: false, duration: '65分钟' },
+      { id: 5, title: '第5章 线性代数基础', completed: false, duration: '50分钟' },
+    ],
+  },
+  {
+    id: 3,
+    name: '学术写作与论文发表',
+    teacher: '赵教授',
+    desc: '系统学习学术论文写作方法，掌握文献检索、论文结构、写作规范和投稿流程。',
+    cover: '/images/courses/course-writing.jpg',
+    progress: 88,
+    status: '进行中',
+    chapters: [
+      { id: 1, title: '第1章 学术写作概述', completed: true, duration: '40分钟' },
+      { id: 2, title: '第2章 文献检索与管理', completed: true, duration: '45分钟' },
+      { id: 3, title: '第3章 论文结构与写作', completed: true, duration: '55分钟' },
+      { id: 4, title: '第4章 学术规范与引用', completed: true, duration: '35分钟' },
+      { id: 5, title: '第5章 投稿与发表', completed: false, duration: '40分钟' },
+    ],
+  },
+  {
+    id: 4,
+    name: '机器学习基础',
+    teacher: '陈教授',
+    desc: '机器学习基础知识入门课程，适合零基础同学快速了解机器学习的核心概念和基本算法。',
+    cover: '/images/courses/course-ml-basic.jpg',
+    progress: 100,
+    status: '已完成',
+    chapters: [
+      { id: 1, title: '第1章 什么是机器学习', completed: true, duration: '30分钟' },
+      { id: 2, title: '第2章 数据预处理', completed: true, duration: '40分钟' },
+      { id: 3, title: '第3章 回归分析', completed: true, duration: '45分钟' },
+      { id: 4, title: '第4章 分类算法', completed: true, duration: '50分钟' },
+    ],
+  },
+]
+
+export const todayPlan = [
+  { id: 1, title: '机器学习导论 - 第4章学习', type: '章节学习', done: true },
+  { id: 2, title: '高等数学 - 章节测验', type: '测验', done: false },
+  { id: 3, title: '学术写作 - 作业提交', type: '作业', done: false },
+]
